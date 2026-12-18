@@ -210,12 +210,10 @@
             "ext": "https://z.qiqiv.cn/666/json/影视解说.json",
             "jar":"https://z.qiqiv.cn/666/spider.jar"
         },
-{
-      "key": "91md.me",
-      "name": "🔞麻豆视频",
-      "api": "https://91md.me/api.php/provide/vod",
-      "detail": "https://91md.me"
-    },
+
+
+
+
     {
       "key": "push_agent",
       "name": "公众号「全云惠」",
