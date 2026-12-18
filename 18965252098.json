@@ -1,5 +1,5 @@
 {
-  "spider": "http://118.89.172.248:8025/jar/tan.php",
+  "spider": "http://47.120.41.246:8025/vip/jar/lubin.php",
   "lives": [
     {
       "name": "全云惠平台直播",
@@ -44,32 +44,6 @@
       "hide":1
     },
 {
-      "key": "YunDuo",
-      "name": "全云惠┃大鹅",
-      "type": 3,
-      "api": "csp_YunDuo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "host": "https://323433ssdfd.top",
-        "block": [
-          "PO蓝光",
-          "CO4K",
-          "ZJ4k",
-          "NB蓝光"
-        ]
-      }
-    },
-{
-      "key": "Dubk",
-      "name": "全云惠┃杜北",
-      "type": 3,
-      "api": "csp_Dubk",
-      "searchable": 1,
-      "filterable": 1
-    },
-{
       "key": "柠檬",
       "name": "全云惠┃柠檬",
       "type": 3,
@@ -77,26 +51,6 @@
       "playerType": 2,
       "jar": "https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png;md5;939FFBC2941A28CA533F2653FA4B449E",
       "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
-    },
-{
-      "key": "橘子",
-      "name": "全云惠┃橘子",
-      "type": 3,
-      "api": "csp_AppDramaV5",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "橘汁",
-        "commonKey": "ed5fdsgucxumegqa",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.asjdhjhd.mgd.p3",
-        "site": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
-        "version": "3.0.7.0",
-        "decrypt": "1"
-      }
     },
     {
       "key":"苹果",
@@ -126,6 +80,34 @@
       "api":"csp_Duboku"
     },
     {
+      "key":"世界听书",
+      "name":"全云惠┃听书",
+      "type":3,
+      "api":"csp_TingShijie",
+      "style":{
+        "type":"list"
+      }
+    },
+
+    {
+      "key":"feifan",
+      "name":"全云惠┃非凡",
+      "type":1,
+      "api":"http://ffzy5.tv/api.php/provide/vod",
+      "searchable":1,
+      "quickSearch":1,
+      "filterable":1,
+      "categories":[
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "战争片",
+        "国产剧",
+        "大陆综艺",
+      ],
+      "hide":1
+    },
+    {
       "key":"戏曲多多",
       "name":"全云惠┃戏曲",
       "type":3,
@@ -134,20 +116,7 @@
         "type":"list"
       }
     },
-{
-      "key": "KuKuMusic",
-      "name": "全云惠┃音乐",
-      "type": 3,
-      "api": "csp_KuKuMusic",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "oval",
-        "ratio": 1
-      }
-    },
+
         {
             "key": "戏 曲",
             "name": "全云惠┃国粹",
@@ -214,9 +183,23 @@
             "ext": "https://z.qiqiv.cn/666/json/Bili短剧.json",
             "jar":"https://z.qiqiv.cn/666/spider.jar"
         },
-
-
-
+        {
+            "key": "影视解说",
+            "name": "全云惠┃解说",
+            "type": 3,
+            "api": "csp_Bili",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0,
+            "ext": "https://z.qiqiv.cn/666/json/影视解说.json",
+            "jar":"https://z.qiqiv.cn/666/spider.jar"
+        },
+{
+      "key": "91md.me",
+      "name": "🔞麻豆视频",
+      "api": "https://91md.me/api.php/provide/vod",
+      "detail": "https://91md.me"
+    },
     {
       "key": "push_agent",
       "name": "公众号「全云惠」",
